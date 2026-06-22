@@ -1,0 +1,223 @@
+/* ============================================
+   CivicPulse Design System — CSS Variables
+   ============================================ */
+
+:root {
+  /* ── Color Palette ── */
+  --color-bg-deepest:    #050816;
+  --color-bg-deep:       #0a0e27;
+  --color-bg-base:       #0f1333;
+  --color-bg-elevated:   #151a3e;
+  --color-bg-surface:    #1a2049;
+  --color-bg-hover:      #222855;
+
+  /* Glass */
+  --glass-bg:            rgba(15, 19, 51, 0.65);
+  --glass-bg-hover:      rgba(26, 32, 73, 0.75);
+  --glass-border:        rgba(99, 102, 241, 0.15);
+  --glass-border-hover:  rgba(99, 102, 241, 0.35);
+  --glass-shadow:        0 8px 32px rgba(0, 0, 0, 0.3);
+
+  /* Primary — Indigo / Violet */
+  --color-primary-50:    #eef2ff;
+  --color-primary-100:   #e0e7ff;
+  --color-primary-200:   #c7d2fe;
+  --color-primary-300:   #a5b4fc;
+  --color-primary-400:   #818cf8;
+  --color-primary-500:   #6366f1;
+  --color-primary-600:   #4f46e5;
+  --color-primary-700:   #4338ca;
+
+  /* Accent — Cyan */
+  --color-accent-400:    #22d3ee;
+  --color-accent-500:    #06b6d4;
+
+  /* Success — Emerald */
+  --color-success-400:   #34d399;
+  --color-success-500:   #10b981;
+  --color-success-600:   #059669;
+
+  /* Warning — Amber */
+  --color-warning-400:   #fbbf24;
+  --color-warning-500:   #f59e0b;
+  --color-warning-600:   #d97706;
+
+  /* Danger — Rose */
+  --color-danger-400:    #fb7185;
+  --color-danger-500:    #ef4444;
+  --color-danger-600:    #dc2626;
+
+  /* Info — Sky */
+  --color-info-400:      #38bdf8;
+  --color-info-500:      #0ea5e9;
+
+  /* Text */
+  --text-primary:        #f1f5f9;
+  --text-secondary:      #94a3b8;
+  --text-muted:          #64748b;
+  --text-inverse:        #0f172a;
+
+  /* Gradients */
+  --gradient-primary:    linear-gradient(135deg, #6366f1 0%, #818cf8 50%, #a78bfa 100%);
+  --gradient-accent:     linear-gradient(135deg, #06b6d4 0%, #22d3ee 100%);
+  --gradient-success:    linear-gradient(135deg, #059669 0%, #34d399 100%);
+  --gradient-warning:    linear-gradient(135deg, #d97706 0%, #fbbf24 100%);
+  --gradient-danger:     linear-gradient(135deg, #dc2626 0%, #fb7185 100%);
+  --gradient-mesh:       radial-gradient(ellipse at 20% 50%, rgba(99,102,241,0.08) 0%, transparent 50%),
+                         radial-gradient(ellipse at 80% 20%, rgba(6,182,212,0.06) 0%, transparent 50%),
+                         radial-gradient(ellipse at 50% 80%, rgba(16,185,129,0.05) 0%, transparent 50%);
+
+  /* ── Typography ── */
+  --font-heading:        'Outfit', sans-serif;
+  --font-body:           'Inter', sans-serif;
+  --font-mono:           'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.8125rem;  /* 13px */
+  --text-base: 0.875rem;   /* 14px */
+  --text-md:   1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  1.875rem;   /* 30px */
+  --text-4xl:  2.25rem;    /* 36px */
+  --text-5xl:  3rem;       /* 48px */
+
+  --leading-tight:  1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+
+  /* ── Spacing ── */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* ── Layout ── */
+  --sidebar-width:       260px;
+  --sidebar-collapsed:   72px;
+  --topbar-height:       64px;
+  --ai-panel-width:      420px;
+
+  /* ── Borders ── */
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  14px;
+  --radius-xl:  20px;
+  --radius-full: 9999px;
+
+  --border-default: 1px solid rgba(99, 102, 241, 0.12);
+  --border-hover:   1px solid rgba(99, 102, 241, 0.3);
+
+  /* ── Shadows ── */
+  --shadow-sm:   0 1px 3px rgba(0,0,0,0.2);
+  --shadow-md:   0 4px 12px rgba(0,0,0,0.25);
+  --shadow-lg:   0 8px 32px rgba(0,0,0,0.3);
+  --shadow-xl:   0 16px 48px rgba(0,0,0,0.4);
+  --shadow-glow: 0 0 20px rgba(99,102,241,0.25);
+
+  /* ── Transitions ── */
+  --transition-fast:   150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base:   250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow:   400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-Index ── */
+  --z-base:     1;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-sidebar:  300;
+  --z-topbar:   400;
+  --z-overlay:  500;
+  --z-modal:    600;
+  --z-ai-panel: 550;
+  --z-toast:    700;
+}
+
+/* ── Keyframe Animations ── */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+
+@keyframes slideOutRight {
+  from { transform: translateX(0); }
+  to   { transform: translateX(100%); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.5; }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 5px rgba(99,102,241,0.3); }
+  50%      { box-shadow: 0 0 20px rgba(99,102,241,0.6); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-5px); }
+}
+
+@keyframes typingDot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30%           { transform: translateY(-6px); opacity: 1; }
+}
+
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes ripple {
+  0%   { transform: scale(0); opacity: 0.5; }
+  100% { transform: scale(4); opacity: 0; }
+}

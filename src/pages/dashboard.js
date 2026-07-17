@@ -59,7 +59,7 @@ export function renderDashboard(container) {
           <span style="font-size: var(--text-xs); color: var(--text-muted);">Just now</span>
         </div>
         <h3 style="font-size: var(--text-md); margin-bottom: var(--space-2);">Multi-Domain Anomaly Detected</h3>
-        <p>Traffic congestion on Route 7 is correlating with a 15% spike in PM2.5 emissions in the Industrial Park district. Recommend activating adaptive signal timing to improve flow.</p>
+        <p>Traffic congestion on Ring Road is correlating with a 15% spike in PM2.5 emissions in the Okhla Industrial district. Recommend activating adaptive signal timing to improve flow.</p>
         <div style="margin-top: var(--space-4); display: flex; gap: var(--space-2);">
           <button class="btn btn-primary btn-sm" onclick="document.getElementById('ai-toggle-btn').click();">Analyze Full Impact</button>
           <button class="btn btn-secondary btn-sm">Dismiss</button>
@@ -115,7 +115,10 @@ export function renderDashboard(container) {
     <!-- Map Section -->
     <div class="card" style="margin-top: var(--space-6); animation-delay: 0.4s;">
       <div class="card-header">
-        <div class="card-title">Live City Map</div>
+        <div class="card-title" style="display: flex; align-items: center; gap: 8px;">
+          <div class="status-dot status-dot--online"></div>
+          Live Satellite Feed
+        </div>
         <div style="display: flex; gap: var(--space-2);">
           <span class="chip" style="background: rgba(99,102,241,0.2); color: var(--color-primary-300); border-color: var(--color-primary-500);">All Domains</span>
           <span class="chip">Mobility</span>
@@ -123,7 +126,10 @@ export function renderDashboard(container) {
           <span class="chip">Environment</span>
         </div>
       </div>
-      <div id="dashboard-map" class="map-container" style="height: 400px;"></div>
+      <div style="position: relative; height: 400px; border-radius: var(--radius-md); overflow: hidden; border: var(--border-default);">
+        <div id="dashboard-map" class="map-container satellite-mode" style="height: 100%; border: none; border-radius: 0;"></div>
+        <div class="radar-scan-overlay"></div>
+      </div>
     </div>
   `;
 
@@ -217,15 +223,16 @@ function initMap() {
   const mapEl = document.getElementById('dashboard-map');
   if (!mapEl || !window.L) return;
 
-  // Center on Metro City (using NY coords as proxy)
+  // Center on New Delhi
   const map = L.map('dashboard-map', {
     zoomControl: false,
     attributionControl: false
-  }).setView([40.7580, -73.9755], 13);
+  }).setView([28.6139, 77.2090], 11);
 
-  // Add dark theme map tiles (CartoDB Dark Matter)
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    maxZoom: 19
+  // Add high-resolution satellite map tiles (Google Maps)
+  L.tileLayer('https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}', {
+    maxZoom: 20,
+    attribution: 'Map data &copy; Google'
   }).addTo(map);
 
   // Add zoom control to top right

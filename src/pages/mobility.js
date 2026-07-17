@@ -24,8 +24,8 @@ export function renderMobility(container) {
         </div>
         <span style="font-size: var(--text-xs); color: var(--text-muted);">Confidence: 92%</span>
       </div>
-      <h3 style="font-size: var(--text-md); margin-bottom: var(--space-2);">Congestion Risk on Route 7</h3>
-      <p>Historical models and current sensor data indicate an 85% probability of severe congestion on Route 7 starting at 16:30. Recommend redirecting non-essential traffic to Route 12 via dynamic signage.</p>
+      <h3 style="font-size: var(--text-md); margin-bottom: var(--space-2);">Congestion Risk on Ring Road</h3>
+      <p>Historical models and current sensor data indicate an 85% probability of severe congestion on Ring Road starting at 16:30. Recommend redirecting non-essential traffic to NH-48 via dynamic signage.</p>
       <div style="margin-top: var(--space-4); display: flex; gap: var(--space-2);">
         <button class="btn btn-primary btn-sm">Deploy Adaptive Signage</button>
         <button class="btn btn-secondary btn-sm" onclick="document.getElementById('ai-toggle-btn').click();">Ask AI for Alternatives</button>

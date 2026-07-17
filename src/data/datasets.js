@@ -26,14 +26,14 @@ function generateSeasonalTrend(base, count, amplitude, phase = 0) {
 
 /* ── City Districts ── */
 export const districts = [
-  { id: 1, name: 'Downtown Core',     lat: 40.7580, lng: -73.9855, population: 82400 },
-  { id: 2, name: 'Riverside',         lat: 40.7680, lng: -73.9555, population: 64200 },
-  { id: 3, name: 'Greenwood Heights', lat: 40.7480, lng: -73.9755, population: 53100 },
-  { id: 4, name: 'Industrial Park',   lat: 40.7380, lng: -73.9655, population: 28900 },
-  { id: 5, name: 'University Quarter',lat: 40.7780, lng: -73.9655, population: 71800 },
-  { id: 6, name: 'Harbor Point',      lat: 40.7280, lng: -73.9855, population: 45600 },
-  { id: 7, name: 'Sunset Gardens',    lat: 40.7680, lng: -73.9955, population: 58300 },
-  { id: 8, name: 'Northbridge',       lat: 40.7880, lng: -73.9755, population: 39700 }
+  { id: 1, name: 'Connaught Place',    lat: 28.6304, lng: 77.2177, population: 152400 },
+  { id: 2, name: 'South Extension',    lat: 28.5684, lng: 77.2198, population: 264200 },
+  { id: 3, name: 'Vasant Vihar',       lat: 28.5583, lng: 77.1601, population: 153100 },
+  { id: 4, name: 'Okhla Industrial',   lat: 28.5284, lng: 77.2721, population: 228900 },
+  { id: 5, name: 'North Campus',       lat: 28.6874, lng: 77.2046, population: 171800 },
+  { id: 6, name: 'Chandni Chowk',      lat: 28.6505, lng: 77.2303, population: 345600 },
+  { id: 7, name: 'Karol Bagh',         lat: 28.6519, lng: 77.1895, population: 258300 },
+  { id: 8, name: 'Dwarka Sector 21',   lat: 28.5521, lng: 77.0583, population: 239700 }
 ];
 
 /* ── Dashboard ── */
@@ -59,12 +59,12 @@ export function getDashboardData() {
       safety: generateTrend(80, 30, 3, 0.08)
     },
     recentAlerts: [
-      { type: 'warning', title: 'Traffic Congestion Alert', message: 'Route 7 experiencing 40% above normal congestion', time: '12m ago', domain: 'Mobility' },
-      { type: 'info', title: 'Air Quality Update', message: 'AQI improved to 42 (Good) across all districts', time: '28m ago', domain: 'Environment' },
-      { type: 'danger', title: 'ER Capacity Warning', message: 'Downtown Core hospital at 94% capacity', time: '45m ago', domain: 'Healthcare' },
+      { type: 'warning', title: 'Traffic Congestion Alert', message: 'Ring Road experiencing 40% above normal congestion', time: '12m ago', domain: 'Mobility' },
+      { type: 'info', title: 'Air Quality Update', message: 'AQI improved to 142 (Moderate) across all districts', time: '28m ago', domain: 'Environment' },
+      { type: 'danger', title: 'ER Capacity Warning', message: 'AIIMS New Delhi at 94% capacity', time: '45m ago', domain: 'Healthcare' },
       { type: 'success', title: 'Energy Goal Achieved', message: 'Solar generation exceeded daily target by 12%', time: '1h ago', domain: 'Energy' },
-      { type: 'info', title: 'Citizen Feedback Spike', message: '23 new service requests in University Quarter', time: '1h ago', domain: 'Engagement' },
-      { type: 'warning', title: 'Water Usage Anomaly', message: 'Industrial Park water consumption 30% above baseline', time: '2h ago', domain: 'Energy' }
+      { type: 'info', title: 'Citizen Feedback Spike', message: '23 new Swachh Bharat requests in North Campus', time: '1h ago', domain: 'Engagement' },
+      { type: 'warning', title: 'Water Usage Anomaly', message: 'Okhla Industrial water consumption 30% above baseline', time: '2h ago', domain: 'Energy' }
     ]
   };
 }
@@ -98,11 +98,11 @@ export function getMobilityData() {
       level: ['low', 'moderate', 'high', 'severe'][randomBetween(0, 3)]
     })),
     topRoutes: [
-      { name: 'Route 7 (Downtown → Riverside)',      delay: randomBetween(8, 22), trend: 'up' },
-      { name: 'Route 12 (Harbor → University)',       delay: randomBetween(5, 15), trend: 'down' },
-      { name: 'Route 3 (Northbridge → Industrial)',   delay: randomBetween(3, 12), trend: 'neutral' },
-      { name: 'Route 9 (Sunset → Downtown)',          delay: randomBetween(10, 25), trend: 'up' },
-      { name: 'Route 15 (Greenwood → Harbor)',        delay: randomBetween(4, 10), trend: 'down' }
+      { name: 'Ring Road (AIIMS → Dhaula Kuan)',   delay: randomBetween(18, 42), trend: 'up' },
+      { name: 'NH-48 (Gurgaon → Delhi)',           delay: randomBetween(25, 55), trend: 'up' },
+      { name: 'Outer Ring Road (Nehru Place)',     delay: randomBetween(15, 32), trend: 'neutral' },
+      { name: 'Barapullah Flyover',                delay: randomBetween(10, 25), trend: 'up' },
+      { name: 'Mathura Road (Ashram Chowk)',       delay: randomBetween(24, 40), trend: 'down' }
     ]
   };
 }
@@ -159,10 +159,10 @@ export function getHealthcareData() {
       teleHealthSessions: randomBetween(120, 280)
     },
     bedsByFacility: [
-      { name: 'Metro General Hospital',   total: 450, occupied: randomBetween(340, 430), er_wait: randomBetween(15, 40) },
-      { name: 'Riverside Medical Center',  total: 280, occupied: randomBetween(200, 265), er_wait: randomBetween(12, 35) },
-      { name: 'University Health System',  total: 320, occupied: randomBetween(240, 305), er_wait: randomBetween(10, 30) },
-      { name: 'Harbor Community Clinic',   total: 85,  occupied: randomBetween(55, 80),   er_wait: randomBetween(8, 25) }
+      { name: 'AIIMS New Delhi',             total: 2450, occupied: randomBetween(2140, 2400), er_wait: randomBetween(35, 140) },
+      { name: 'Safdarjung Hospital',         total: 2800, occupied: randomBetween(2500, 2765), er_wait: randomBetween(42, 135) },
+      { name: 'Apollo Indraprastha',         total: 720,  occupied: randomBetween(540, 705), er_wait: randomBetween(10, 40) },
+      { name: 'Max Super Speciality',        total: 585,  occupied: randomBetween(455, 580), er_wait: randomBetween(18, 45) }
     ],
     diseaseSurveillance: {
       labels: dayLabels,

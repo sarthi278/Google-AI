@@ -66,13 +66,13 @@ class DataSimulator {
 
   _generateAlert() {
     const alerts = [
-      { type: 'warning', domain: 'Mobility', title: 'Traffic Congestion Detected', message: `Route ${randomBetween(1, 15)} experiencing ${randomBetween(25, 55)}% above normal congestion levels` },
-      { type: 'info', domain: 'Environment', title: 'AQI Update', message: `Air quality index in ${['Downtown Core', 'Riverside', 'Greenwood Heights'][randomBetween(0, 2)]} changed to ${randomBetween(25, 75)}` },
-      { type: 'danger', domain: 'Healthcare', title: 'ER Capacity Alert', message: `${['Metro General', 'Riverside Medical', 'University Health'][randomBetween(0, 2)]} at ${randomBetween(85, 98)}% bed occupancy` },
+      { type: 'warning', domain: 'Mobility', title: 'Traffic Congestion Detected', message: `${['Ring Road', 'NH-48', 'Outer Ring Road', 'Barapullah', 'Mathura Road'][randomBetween(0, 4)]} experiencing ${randomBetween(25, 55)}% above normal congestion levels` },
+      { type: 'info', domain: 'Environment', title: 'AQI Update', message: `Air quality index in ${['Connaught Place', 'Okhla', 'Chandni Chowk'][randomBetween(0, 2)]} changed to ${randomBetween(150, 475)}` },
+      { type: 'danger', domain: 'Healthcare', title: 'ER Capacity Alert', message: `${['AIIMS', 'Safdarjung', 'Apollo'][randomBetween(0, 2)]} at ${randomBetween(85, 98)}% bed occupancy` },
       { type: 'success', domain: 'Energy', title: 'Renewable Target Met', message: `Solar generation reached ${randomFloat(28, 42, 1)}% of total grid output` },
-      { type: 'warning', domain: 'Safety', title: 'Incident Report', message: `${randomBetween(1, 4)} new incidents reported in ${['Downtown', 'Harbor Point', 'Northbridge'][randomBetween(0, 2)]}` },
-      { type: 'info', domain: 'Engagement', title: 'Citizen Feedback', message: `${randomBetween(5, 18)} new service requests filed in the last hour` },
-      { type: 'success', domain: 'Mobility', title: 'Congestion Cleared', message: `Route ${randomBetween(1, 15)} traffic returned to normal flow` },
+      { type: 'warning', domain: 'Safety', title: 'Incident Report', message: `${randomBetween(1, 4)} new incidents reported in ${['Karol Bagh', 'South Extension', 'Dwarka'][randomBetween(0, 2)]}` },
+      { type: 'info', domain: 'Engagement', title: 'Citizen Feedback', message: `${randomBetween(15, 48)} new Swachh Bharat requests filed in the last hour` },
+      { type: 'success', domain: 'Mobility', title: 'Congestion Cleared', message: `Traffic on ${['Ring Road', 'NH-48', 'Barapullah'][randomBetween(0, 2)]} returned to normal flow` },
       { type: 'warning', domain: 'Energy', title: 'Grid Load Warning', message: `Peak demand approaching ${randomFloat(85, 95, 1)}% of capacity` }
     ];
 

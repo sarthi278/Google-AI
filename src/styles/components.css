@@ -651,3 +651,30 @@
 .leaflet-popup-tip {
   background: var(--color-bg-elevated) !important;
 }
+
+/* ── Live Satellite Overrides ── */
+.satellite-mode .leaflet-tile-pane {
+  /* Remove inversion for satellite, boost contrast and saturation for better quality */
+  filter: brightness(0.9) contrast(1.2) saturate(1.2) !important;
+}
+
+.radar-scan-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 1000;
+  background: linear-gradient(180deg, transparent 0%, rgba(16, 185, 129, 0.2) 50%, transparent 100%);
+  background-size: 100% 200%;
+  animation: radarScan 3s linear infinite;
+  border-radius: var(--radius-md);
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+@keyframes radarScan {
+  0% { background-position: 0% -100%; }
+  100% { background-position: 0% 200%; }
+}

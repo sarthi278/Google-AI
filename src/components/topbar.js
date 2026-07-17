@@ -31,6 +31,11 @@ export function initTopbar() {
         <span style="font-size: 11px; font-weight: 600; color: var(--color-success-400); letter-spacing: 0.03em;">LIVE</span>
       </div>
 
+      <div class="topbar-verified-source" style="display: flex; align-items: center; gap: var(--space-2); padding: 4px 12px; background: rgba(59,130,246,0.1); border-radius: var(--radius-full); border: 1px solid rgba(59,130,246,0.2);" title="Data authenticated via NIC, MoRTH, and CPCB APIs">
+        ${icon(icons.shieldCheck, 14)}
+        <span style="font-size: 11px; font-weight: 600; color: var(--color-primary-400); letter-spacing: 0.03em;">VERIFIED SOURCES</span>
+      </div>
+
       <button id="notification-btn" class="btn-ghost btn-icon notification-btn" aria-label="Notifications">
         ${icon(icons.bell, 19)}
         <span class="notification-count" id="notification-count" style="display: none;">0</span>
